@@ -1,0 +1,130 @@
+:root {
+  color-scheme: dark;
+  --bg: #0c1420;
+  --surface: #131d2f;
+  --surface-strong: #19243d;
+  --text: #f8fbff;
+  --muted: #97a6c4;
+  --accent: #7c5cff;
+  --error: #ff6b6b;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Inter, system-ui, sans-serif;
+  background: radial-gradient(circle at top, rgba(124, 92, 255, 0.18), transparent 35%),
+    linear-gradient(180deg, #0b1220 0%, #090f18 100%);
+  color: var(--text);
+}
+
+.calculator-shell {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.hero h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(2.25rem, 2.5vw, 3rem);
+}
+
+.hero p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.calculator-card {
+  background: rgba(15, 23, 42, 0.95);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 28px;
+  padding: 1.75rem;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.24);
+}
+
+.display {
+  min-height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  border-radius: 22px;
+  margin-bottom: 1rem;
+  background: rgba(255, 255, 255, 0.04);
+  font-size: 1.2rem;
+  letter-spacing: 0.02em;
+}
+
+.input-row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+input {
+  width: 100%;
+  min-height: 56px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 18px;
+  padding: 0 1rem;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text);
+}
+
+button {
+  min-height: 56px;
+  border: none;
+  border-radius: 18px;
+  padding: 0 1.25rem;
+  background: var(--accent);
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 16px 28px rgba(124, 92, 255, 0.24);
+}
+
+.result-box {
+  padding: 1rem;
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.04);
+  color: var(--muted);
+  min-height: 48px;
+}
+
+.history {
+  margin-top: 1rem;
+  display: grid;
+  gap: 0.75rem;
+}
+
+.history-item {
+  padding: 0.9rem 1rem;
+  border-radius: 16px;
+  background: #0f172a;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.history-item strong {
+  display: block;
+  margin-bottom: 0.35rem;
+}
+
+.error {
+  color: var(--error);
+}

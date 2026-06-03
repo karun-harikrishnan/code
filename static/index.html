@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Calculator</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="calculator-shell">
+    <section class="hero">
+      <h1>Modern Calculator</h1>
+      <p>Enter math expressions and get instant JSON results from <code>/api/calc</code>.</p>
+    </section>
+
+    <section class="calculator-card">
+      <div class="display" id="display">0</div>
+      <div class="input-row">
+        <input id="expression" type="text" placeholder="e.g. 12 / (2 + 4) * 3" autocomplete="off" />
+        <button id="evalButton">Evaluate</button>
+      </div>
+      <div class="result-box" id="resultBox">Result will appear here.</div>
+      <div class="history" id="history"></div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
