@@ -63,7 +63,7 @@ def calculate_expression(expression: str) -> float | int:
 
 @app.get("/")
 def home() -> RedirectResponse:
-    return RedirectResponse(url="/static/index.html")
+    return RedirectResponse(url="/static/index1.html")
 
 
 @app.get("/api/calc")
